@@ -7,6 +7,7 @@ metadata:
     app: sms-transmitter
 spec:
   replicas: 1
+  revisionHistoryLimit: 1
   # SQLite는 단일 writer만 지원하고 PVC도 RWO라 롤링 업데이트 중
   # 두 파드가 같은 볼륨에 붙는 상황을 피하려고 Recreate를 쓴다.
   strategy:
